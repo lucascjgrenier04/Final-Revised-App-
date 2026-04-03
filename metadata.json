@@ -1,0 +1,5 @@
+{
+  "name": "LoveBug",
+  "description": "An AI-powered match-making app that finds your perfect match and plans the ideal first date with bug-themed charm.",
+  "requestFramePermissions": ["geolocation"]
+}

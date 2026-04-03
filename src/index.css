@@ -1,0 +1,38 @@
+@import "tailwindcss";
+
+@theme {
+  --color-love-pink-light: #fff5f7;
+  --color-love-pink: #ff8fa3;
+  --color-love-red: #ff4d6d;
+  --color-love-red-dark: #c9184a;
+  --color-love-neutral: #f8f9fa;
+  
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+}
+
+@layer base {
+  body {
+    @apply bg-love-pink-light text-gray-800 font-sans;
+  }
+}
+
+.glass-card {
+  @apply bg-white/80 backdrop-blur-sm border border-love-pink/20 rounded-2xl shadow-xl;
+}
+
+.btn-primary {
+  @apply bg-love-red hover:bg-love-red-dark text-white font-bold py-3 px-6 rounded-full transition-all transform hover:scale-105 active:scale-95 shadow-lg flex items-center justify-center gap-2;
+}
+
+.btn-secondary {
+  @apply bg-white border-2 border-love-pink text-love-red hover:bg-love-pink-light font-bold py-3 px-6 rounded-full transition-all transform hover:scale-105 active:scale-95 shadow-md flex items-center justify-center gap-2;
+}
+
+.input-field {
+  @apply w-full bg-white border-2 border-love-pink/30 rounded-xl px-4 py-3 focus:border-love-red focus:outline-none transition-colors;
+}
+
+.label-text {
+  @apply block text-sm font-semibold text-love-red-dark mb-1 ml-1;
+}
+
